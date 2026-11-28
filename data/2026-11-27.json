@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "run_date": "2026-11-27",
+    "total": 0,
+    "with_links": 0,
+    "without_links": 0,
+    "pct_without_links": 0
+  },
+  "articles_without_links": [],
+  "link_distribution": {
+    "0_links": 0,
+    "1_link": 0,
+    "2_links": 0,
+    "3_links": 0,
+    "4_links": 0,
+    "5plus_links": 0
+  },
+  "internal_external": {
+    "more_internal": 0,
+    "more_external": 0,
+    "equal": 0
+  },
+  "totals": {
+    "total_internal": 0,
+    "total_external": 0,
+    "pct_internal": 0
+  },
+  "first_paragraph": {
+    "stats": {
+      "run_date": "2026-11-27",
+      "total": 0,
+      "with_links": 0,
+      "without_links": 0,
+      "pct_with_links": 0
+    },
+    "categories": {}
+  },
+  "autorenseiten": {
+    "stats": {
+      "run_date": "2026-11-27",
+      "total": 0,
+      "with_links": 0,
+      "without_links": 0,
+      "pct_without_links": 0
+    },
+    "articles_without_links": []
+  },
+  "h1_h2": {
+    "stats": {
+      "total": 0,
+      "above_90": 0,
+      "above_80": 0,
+      "below_80": 0,
+      "average_similarity": 0.0,
+      "pct_above_90": 0.0,
+      "pct_above_80_plus": 0.0
+    },
+    "articles": []
+  }
+}
