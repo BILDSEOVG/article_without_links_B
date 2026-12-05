@@ -1,19 +1,5 @@
 [
   {
-    "run_date": "2026-11-03",
-    "total": 232,
-    "with_links": 211,
-    "without_links": 21,
-    "pct_without_links": 9.051724137931034,
-    "h1_h2": {
-      "pct_above_90": 25.0,
-      "pct_above_80_plus": 32.8
-    },
-    "seo_score": {
-      "avg": 18.5
-    }
-  },
-  {
     "run_date": "2026-11-04",
     "total": 232,
     "with_links": 200,
@@ -417,6 +403,20 @@
     },
     "seo_score": {
       "avg": 19.3
+    }
+  },
+  {
+    "run_date": "2026-12-04",
+    "total": 213,
+    "with_links": 189,
+    "without_links": 24,
+    "pct_without_links": 11.267605633802818,
+    "h1_h2": {
+      "pct_above_90": 20.2,
+      "pct_above_80_plus": 31.5
+    },
+    "seo_score": {
+      "avg": 19.1
     }
   }
 ]
